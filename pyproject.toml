@@ -1,0 +1,17 @@
+[project]
+name = "csv-tool"
+version = "0.1.0"
+description = "A small command line tool to work with CSV files."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+csv_tool = "main:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["main"]
